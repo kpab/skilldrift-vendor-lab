@@ -29,32 +29,6 @@
       }
     },
     {
-      "name": "ctf-misc",
-      "path": "skills/ctf-misc",
-      "source": {
-        "type": "github",
-        "repo": "kpab/ctf-skills",
-        "ref": "main",
-        "subdir": "ctf-misc",
-        "commit": "0a3a9c41bdef1ffb845e71cb53a7a6adbec85956"
-      },
-      "files": {
-        "SKILL.md": "sha256:7c93032c00d982370a77cd12e418410155bd69737bdce2c531f029009f284487",
-        "bashjails.md": "sha256:efd81ae50cbbb82356ec6b09a2920bb5b04e1c7f85dcb0c6787ba7166fdeded8",
-        "ctfd-navigation.md": "sha256:04b31fe69a64bd4543b3441160ded9921f6ac55c51931ece38b3f54f6d4eacbf",
-        "dns.md": "sha256:04be1c7d9ce7560fb861d3a17b227997c6919614e65101994ef5615d756ba8c4",
-        "encodings-advanced.md": "sha256:5c2b2e3ddb6421b0246d3aea8a03aba1a5900ec3208863969cc94b0b285b5beb",
-        "encodings.md": "sha256:2d3a79409a4ca99de17710facb5a240431e616aa4ca052513a5ea5efba27b7e7",
-        "games-and-vms-2.md": "sha256:9475ab08dd561a8d3db502ba0d5ebf650d612a1dd287706e72d45675baf73477",
-        "games-and-vms-3.md": "sha256:399b8ea917f7bb0616f768689b11d8cea03de201e956ed2a6479cb72b0d67d7b",
-        "games-and-vms-4.md": "sha256:290523ba755d0440bed56095c361b279ccdc221ee8844c18f154962cc07581b0",
-        "games-and-vms.md": "sha256:874dffbe3584051b7244a4f2827631dc1a6e9ab40feac65401d6b0172b8745aa",
-        "linux-privesc.md": "sha256:d7550c94cd9330cd052f947dea15c65bb29dfe3dbd01fcfb52b44e1a3035b83e",
-        "pyjails.md": "sha256:77e7cbb9d415584075ff5aa4a37381921c9c0fb82fc592f168ebe9921f7917ed",
-        "rf-sdr.md": "sha256:ea61aa6d6eeba16923b6482df80c43ace8352179854ce4292b9246853af5bc04"
-      }
-    },
-    {
       "name": "ctf-pwn",
       "path": "skills/ctf-pwn",
       "source": {
@@ -109,6 +83,20 @@
         "server-side.md": "sha256:b75f7bd09f5e8a84c940222a3157f92ce1e17ddae8264320b028fad4f49972f5",
         "sql-injection.md": "sha256:ecae7beacd1187a4bd469b5e7f5271e153b54779b7357cc9eca2d1f75916c29f",
         "web3.md": "sha256:feb9fd8a498a14c413a7673c7d9dad8c690866096053f28d5a6b7315f9b9a0dd"
+      }
+    },
+    {
+      "name": "safe-formatter",
+      "path": "skills/safe-formatter",
+      "source": {
+        "type": "github",
+        "repo": "kpab/ctf-skills",
+        "ref": "main",
+        "subdir": "safe-formatter",
+        "commit": "36fd8c8dbb3f4be8577149df530037fe604da62e"
+      },
+      "files": {
+        "SKILL.md": "sha256:287f959b9e613c5983189bb2bc6379d3f8e3623ff2061403c50e4cf300f9c1f8"
       }
     }
   ]

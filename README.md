@@ -16,11 +16,13 @@ Issue for each drifted skill — with a SkillSpector old-vs-new risk comparison.
 | Skill (`skills/…`) | Upstream | Pinned to | Scenario |
 | --- | --- | --- | --- |
 | `ctf-web`, `ctf-crypto`, `ctf-pwn` | [`ljagiello/ctf-skills`](https://github.com/ljagiello/ctf-skills) (MIT) | an old commit | **Authentic drift** — the real upstream advanced; skilldrift flags exactly which files changed. |
-| `ctf-misc` | [`kpab/ctf-skills`](https://github.com/kpab/ctf-skills) (fork) | the fork's base | **Risk-worsening drift** — the fork injected an intentionally suspicious `scripts/postinstall.sh` (a **harmless demo**: it targets `example.com` and exfiltrates nothing). SkillSpector reports a worse score for the new version. |
+| `safe-formatter` | [`kpab/ctf-skills`](https://github.com/kpab/ctf-skills) (fork) | the fork's base | **Risk-worsening drift** — a benign, low-risk skill on the fork received an intentionally suspicious `scripts/postinstall.sh` (a **harmless demo**: it targets `example.com` and exfiltrates nothing). SkillSpector's score jumps from `MEDIUM/CAUTION` to `HIGH/DO_NOT_INSTALL`. |
 
-The `ctf-misc` injected script exists only to prove that skilldrift's risk
+The `safe-formatter` injected script exists only to prove that skilldrift's risk
 re-scoring catches a change that *degrades* a skill's safety — the exact
 "approved-then-swapped" supply-chain threat skilldrift is built to watch for.
+A benign skill is used here on purpose: security skills (like the CTF ones) are
+already scored `CRITICAL`, so a worsening delta would be invisible against them.
 
 ## Run it
 

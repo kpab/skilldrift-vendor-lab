@@ -1,0 +1,21 @@
+name: skilldrift
+
+# Watch the third-party upstreams recorded in skilldrift.lock for drift and
+# open an Issue (with SkillSpector old-vs-new risk re-scoring) when they change.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *" # daily 06:00 UTC
+
+permissions:
+  contents: read # actions/checkout reads skilldrift.lock from the workspace
+  issues: write # skilldrift opens/updates drift Issues in this repo
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: kpab/skilldrift@v0.1.2
+        with:
+          scan-risk: "true"
